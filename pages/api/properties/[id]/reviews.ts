@@ -31,7 +31,7 @@ export default function handler(
 
     // Return reviews for the property
     res.status(200).json(property.reviews || []);
-  } catch (error) {
+  } catch {
     res.status(500).json({ message: 'Internal server error' });
   }
 }

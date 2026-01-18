@@ -15,7 +15,7 @@ export default function handler(
   try {
     // Return all properties from sample data
     res.status(200).json(PROPERTYLISTINGSAMPLE);
-  } catch (error) {
+  } catch {
     res.status(500).json({ message: 'Internal server error' });
   }
 }
