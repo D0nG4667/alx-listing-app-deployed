@@ -56,7 +56,7 @@ const BookingForm = () => {
       console.log("Booking response:", response.status);
     } catch (error) {
       setError("Failed to submit booking. Please try again.");
-      console.error("Booking error:", error, response.status);
+      console.error("Booking error:", error);
     } finally {
       setLoading(false);
     }
